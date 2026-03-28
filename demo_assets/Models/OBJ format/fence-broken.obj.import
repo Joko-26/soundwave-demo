@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://qfj4x5qvicwa"
+path="res://.godot/imported/fence-broken.obj-a48113c8f4d0a80fd203f3a64a001ecc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence-broken.obj-a48113c8f4d0a80fd203f3a64a001ecc.mesh"]
+
+source_file="res://demo_assets/Models/OBJ format/fence-broken.obj"
+dest_files=["res://.godot/imported/fence-broken.obj-a48113c8f4d0a80fd203f3a64a001ecc.mesh", "res://.godot/imported/fence-broken.obj-a48113c8f4d0a80fd203f3a64a001ecc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

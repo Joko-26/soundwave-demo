@@ -6,4 +6,4 @@ func _on_3d_button_pressed() -> void:
 
 
 func _on_2d_button_pressed() -> void:
-	pass # Replace with function body.
+	get_tree().change_scene_to_file("res://scenes/demo_3d.tscn")
