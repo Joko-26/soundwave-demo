@@ -4,121 +4,6 @@
 [ext_resource type="Script" uid="uid://bp5oy7ti5eqee" path="res://scripts/hud.gd" id="2_d4m3s"]
 [ext_resource type="Script" uid="uid://d53nftiaudtv" path="res://scripts/reticle.gd" id="4_hcdxn"]
 
-[sub_resource type="Animation" id="Animation_68xwl"]
-length = 0.001
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("cameraController/Camera3D:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("cameraController/Camera3D:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("cameraController/Camera3D:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-
-[sub_resource type="Animation" id="Animation_nybob"]
-resource_name = "end_sneak"
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("cameraController/Camera3D:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("cameraController/Camera3D:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(-0.6, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("cameraController/Camera3D:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-
-[sub_resource type="Animation" id="Animation_u3rb4"]
-resource_name = "start_sneak"
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("cameraController/Camera3D:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("cameraController/Camera3D:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -0.6, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("cameraController/Camera3D:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 1)
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_wwvfn"]
-_data = {
-&"RESET": SubResource("Animation_68xwl"),
-&"end_sneak": SubResource("Animation_nybob"),
-&"start_sneak": SubResource("Animation_u3rb4")
-}
-
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h2i8x"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_iyc5q"]
@@ -135,9 +20,6 @@ collision_mask = 2
 script = ExtResource("1_bexej")
 JUMP_VELOCITY = 5.0
 CAMERA_CONTROLLER = NodePath("cameraController/Camera3D")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1499691913]
-libraries/ = SubResource("AnimationLibrary_wwvfn")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=726757422]
 shape = SubResource("CapsuleShape3D_h2i8x")
@@ -193,3 +75,23 @@ width = 1.0
 [node name="right" type="Line2D" parent="HUD/reticle" unique_id=1322401082]
 points = PackedVector2Array(5, 0, 15, 0)
 width = 1.0
+
+[node name="score" type="Label" parent="HUD" unique_id=1761292766]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+text = "0/7 coins collected"
+
+[node name="controls" type="Label" parent="HUD" unique_id=1988375599]
+offset_left = 15.0
+offset_top = 14.0
+offset_right = 256.0
+offset_bottom = 92.0
+text = "use W, A, S, D to move, 
+jump with SPACE and 
+use the mouse to look around"
+
+[connection signal="area_entered" from="hitbox" to="." method="_on_hitbox_area_entered"]

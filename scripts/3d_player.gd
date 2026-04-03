@@ -24,6 +24,7 @@ var _camera_rotation : Vector3
 var speed : int
 var jump : int
 var stamina := 100.0
+var score = 0
 
 
 # Get the gravity from the project settings to be synced with RigidBody nodes.
@@ -111,3 +112,8 @@ func _physics_process(delta):
 		velocity.z = move_toward(velocity.z, 0, speed)
 		
 	move_and_slide()
+
+
+func _on_hitbox_area_entered(area: Area3D) -> void:
+	score += 1
+	$HUD/score.text = str(score) + "/7 coins collected"

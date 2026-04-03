@@ -72,6 +72,9 @@ radius = 17.029387
 font_color = Color(0, 0, 0, 1)
 outline_color = Color(0, 0, 0, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_h8i8l"]
+font_color = Color(0, 0, 0, 1)
+
 [node name="Demo2d" type="Node2D" unique_id=1175411504]
 
 [node name="tilemap" type="Node2D" parent="." unique_id=911119587]
@@ -114,11 +117,20 @@ offset_bottom = 41.0
 text = "0/7 gems collected"
 label_settings = SubResource("LabelSettings_ij4c2")
 
+[node name="controls" type="Label" parent="." unique_id=816546955]
+offset_left = 22.0
+offset_top = 17.0
+offset_right = 422.0
+offset_bottom = 40.0
+text = "use A and D to move left/right 
+and jump with SPACE"
+label_settings = SubResource("LabelSettings_h8i8l")
+
 [connection signal="body_entered" from="tilemap/TileMapLayer/Coin" to="tilemap/TileMapLayer/Coin" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@19997" to="tilemap/TileMapLayer/@Area2D@19997" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@19998" to="tilemap/TileMapLayer/@Area2D@19998" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@19999" to="tilemap/TileMapLayer/@Area2D@19999" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@20000" to="tilemap/TileMapLayer/@Area2D@20000" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@20001" to="tilemap/TileMapLayer/@Area2D@20001" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@20002" to="tilemap/TileMapLayer/@Area2D@20002" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63767" to="tilemap/TileMapLayer/@Area2D@63767" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63768" to="tilemap/TileMapLayer/@Area2D@63768" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63769" to="tilemap/TileMapLayer/@Area2D@63769" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63770" to="tilemap/TileMapLayer/@Area2D@63770" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63771" to="tilemap/TileMapLayer/@Area2D@63771" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@63772" to="tilemap/TileMapLayer/@Area2D@63772" method="_on_body_entered"]
 [connection signal="area_entered" from="CharacterBody2D/Area2D" to="CharacterBody2D" method="_on_area_2d_area_entered"]
