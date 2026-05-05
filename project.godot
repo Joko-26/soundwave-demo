@@ -11,9 +11,18 @@ config_version=5
 [application]
 
 config/name="Soundwave demo"
+config/tags=PackedStringArray("plugin")
 run/main_scene="uid://duyjiyft8dxvq"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+soundwaveMusicManager="*uid://dm14xfb5jy047"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/soundwave_music_manager/plugin.cfg", "res://addons/soundwave_sfx_manager/plugin.cfg")
 
 [input]
 

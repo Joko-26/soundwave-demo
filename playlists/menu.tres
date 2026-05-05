@@ -1,0 +1,12 @@
+[gd_resource type="AudioStreamPlaylist" format=3 uid="uid://dxid4w65gd2gh"]
+
+[ext_resource type="AudioStream" uid="uid://dqioqo2x1b162" path="res://demo_assets/music/backgroundmusicforvideos-game-gaming-background-music-385611.mp3" id="1_02omd"]
+[ext_resource type="AudioStream" uid="uid://h13ka3rty7ot" path="res://demo_assets/music/backgroundmusicforvideos-game-gaming-minecraft-background-music-379533.mp3" id="2_rjea0"]
+[ext_resource type="AudioStream" uid="uid://tmgt582dfi6f" path="res://demo_assets/music/hitslab-gaming-game-video-game-music-474671.mp3" id="3_7224k"]
+
+[resource]
+shuffle = true
+stream_count = 3
+stream_0 = ExtResource("1_02omd")
+stream_1 = ExtResource("2_rjea0")
+stream_2 = ExtResource("3_7224k")

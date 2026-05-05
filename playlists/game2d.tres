@@ -1,0 +1,10 @@
+[gd_resource type="AudioStreamPlaylist" format=3 uid="uid://ba7kgcim4v5gj"]
+
+[ext_resource type="AudioStream" uid="uid://dqt6dnrdqenxb" path="res://demo_assets/music/viacheslavstarostin-gaming-game-video-game-music-474517 (1).mp3" id="1_uofiv"]
+[ext_resource type="AudioStream" uid="uid://bl8jokn1lf816" path="res://demo_assets/music/viacheslavstarostin-gaming-game-video-game-music-474517.mp3" id="2_1ul6k"]
+
+[resource]
+shuffle = true
+stream_count = 2
+stream_0 = ExtResource("1_uofiv")
+stream_1 = ExtResource("2_1ul6k")

@@ -1,0 +1,10 @@
+[gd_resource type="AudioStreamPlaylist" format=3 uid="uid://b22cwaq5s2v1n"]
+
+[ext_resource type="AudioStream" uid="uid://b4xc0arkak5ao" path="res://demo_assets/music/tatamusic-game-gaming-video-game-music-482380.mp3" id="1_ei1vy"]
+[ext_resource type="AudioStream" uid="uid://cdndc52fxmk4r" path="res://demo_assets/music/tatamusic-game-gaming-minecraft-background-music-377647.mp3" id="2_ikt45"]
+
+[resource]
+shuffle = true
+stream_count = 2
+stream_0 = ExtResource("1_ei1vy")
+stream_1 = ExtResource("2_ikt45")

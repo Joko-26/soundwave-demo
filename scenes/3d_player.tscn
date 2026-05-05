@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://o4rbk83hsbkq" path="res://scripts/3d_player.gd" id="1_bexej"]
 [ext_resource type="Script" uid="uid://bp5oy7ti5eqee" path="res://scripts/hud.gd" id="2_d4m3s"]
 [ext_resource type="Script" uid="uid://d53nftiaudtv" path="res://scripts/reticle.gd" id="4_hcdxn"]
+[ext_resource type="Script" uid="uid://bwt8kbjwegvmd" path="res://addons/soundwave_sfx_manager/soundwave_sfx_manager_3d.gd" id="4_mn6kl"]
+[ext_resource type="AudioStream" uid="uid://bsyokw162a6vw" path="res://demo_assets/sfx/jump.wav" id="5_pky7d"]
+[ext_resource type="AudioStream" uid="uid://vksygplij1uk" path="res://demo_assets/sfx/swoosh-sound-effect-for-fight-scenes-or-transitions-2-149890.mp3" id="6_gg2nm"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h2i8x"]
 
@@ -93,5 +96,13 @@ offset_bottom = 92.0
 text = "use W, A, S, D to move, 
 jump with SPACE and 
 use the mouse to look around"
+
+[node name="SoundwaveSfx3D" type="Node3D" parent="." unique_id=1624662033]
+script = ExtResource("4_mn6kl")
+sfx = Dictionary[String, AudioStream]({
+"coin": ExtResource("5_pky7d"),
+"jump": ExtResource("6_gg2nm")
+})
+metadata/_custom_type_script = "uid://bwt8kbjwegvmd"
 
 [connection signal="area_entered" from="hitbox" to="." method="_on_hitbox_area_entered"]
