@@ -78,7 +78,6 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("escape"):
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 		get_tree().change_scene_to_file("res://scenes/demo.tscn")
-		soundwaveMusicManager.play_playlist("menu")
 
 	# Update camera movement based on mouse movement
 	_update_camera(delta)
@@ -99,7 +98,6 @@ func _physics_process(delta):
 	# Jumping
 	if Input.is_action_just_pressed("space") and is_on_floor():
 		velocity.y = jump
-		$SoundwaveSfx3D.play_sfx("jump")
 	
 	# Moving
 	var input_dir = Input.get_vector("a", "d", "w", "s")
@@ -119,4 +117,3 @@ func _physics_process(delta):
 func _on_hitbox_area_entered(area: Area3D) -> void:
 	score += 1
 	$HUD/score.text = str(score) + "/7 coins collected"
-	$SoundwaveSfx3D.play_sfx("coin")

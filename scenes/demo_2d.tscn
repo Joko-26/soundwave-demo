@@ -4,9 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://3rwmggy8dmu8" path="res://demo_assets/tilesets/bg2d.tres" id="1_if31x"]
 [ext_resource type="Script" uid="uid://c6v63d38jkytn" path="res://scripts/2d_player.gd" id="3_ij4c2"]
 [ext_resource type="Texture2D" uid="uid://dsmuhmmjkatho" path="res://demo_assets/UI/Tiles/Characters/tile_0000.png" id="4_27vjq"]
-[ext_resource type="Script" uid="uid://pq8b7qgua5ye" path="res://addons/soundwave_sfx_manager/soundwave_sfx_manager_2d.gd" id="5_ulrfl"]
-[ext_resource type="AudioStream" uid="uid://bsyokw162a6vw" path="res://demo_assets/sfx/jump.wav" id="6_ij6ys"]
-[ext_resource type="AudioStream" uid="uid://vksygplij1uk" path="res://demo_assets/sfx/swoosh-sound-effect-for-fight-scenes-or-transitions-2-149890.mp3" id="7_ij6ys"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3prcb"]
 texture = ExtResource("1_if31x")
@@ -112,14 +109,6 @@ collision_mask = 4
 position = Vector2(0, 4)
 shape = SubResource("CircleShape2D_we5qr")
 
-[node name="SoundwaveSfx2D" type="Node2D" parent="CharacterBody2D" unique_id=497454704]
-script = ExtResource("5_ulrfl")
-sfx = Dictionary[String, AudioStream]({
-"gem": ExtResource("6_ij6ys"),
-"jump": ExtResource("7_ij6ys")
-})
-metadata/_custom_type_script = "uid://pq8b7qgua5ye"
-
 [node name="score" type="Label" parent="." unique_id=494935965]
 offset_left = 990.0
 offset_top = 18.0
@@ -138,10 +127,10 @@ and jump with SPACE"
 label_settings = SubResource("LabelSettings_h8i8l")
 
 [connection signal="body_entered" from="tilemap/TileMapLayer/Coin" to="tilemap/TileMapLayer/Coin" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40236" to="tilemap/TileMapLayer/@Area2D@40236" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40237" to="tilemap/TileMapLayer/@Area2D@40237" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40238" to="tilemap/TileMapLayer/@Area2D@40238" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40239" to="tilemap/TileMapLayer/@Area2D@40239" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40240" to="tilemap/TileMapLayer/@Area2D@40240" method="_on_body_entered"]
-[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@40241" to="tilemap/TileMapLayer/@Area2D@40241" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23562" to="tilemap/TileMapLayer/@Area2D@23562" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23563" to="tilemap/TileMapLayer/@Area2D@23563" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23564" to="tilemap/TileMapLayer/@Area2D@23564" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23565" to="tilemap/TileMapLayer/@Area2D@23565" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23566" to="tilemap/TileMapLayer/@Area2D@23566" method="_on_body_entered"]
+[connection signal="body_entered" from="tilemap/TileMapLayer/@Area2D@23567" to="tilemap/TileMapLayer/@Area2D@23567" method="_on_body_entered"]
 [connection signal="area_entered" from="CharacterBody2D/Area2D" to="CharacterBody2D" method="_on_area_2d_area_entered"]
